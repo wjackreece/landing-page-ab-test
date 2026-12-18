@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page A/B Test | Website Conversion Experience</title>
+<style>
+:root{--ink:#172536;--muted:#657487;--line:#e3e9ef;--bg:#f4f7fa;--card:#fff;--navy:#173b5e;--blue:#3478b8;--teal:#168b83;--amber:#b87921;--red:#b64e4e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:30px 22px 50px}.top{background:linear-gradient(120deg,#142f4b,#245b7c);color:white;padding:34px;border-radius:18px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700;color:#b8d9ed}.top h1{font-size:clamp(27px,4vw,40px);line-height:1.12;margin:12px 0}.top p{max-width:800px;color:#e0edf5;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #ffffff50;border-radius:30px;padding:6px 12px;font-size:12px;color:#edf6fb}
+.section{margin-top:28px}.section h2{font-size:19px;margin:0 0 14px}.section-intro{color:var(--muted);margin:-7px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:0 3px 12px #173b5e08}
+.kpi-label{font-size:12px;color:var(--muted);font-weight:650;text-transform:uppercase;letter-spacing:.7px}.kpi{font-size:29px;font-weight:750;letter-spacing:-1px;margin:7px 0 2px}.sub{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.barrow{display:grid;grid-template-columns:95px 1fr 65px;align-items:center;gap:12px;margin:19px 0}.barbg{height:14px;background:#edf1f5;border-radius:10px;overflow:hidden}.bar{height:100%;border-radius:10px}.blue{background:var(--blue)}.teal{background:var(--teal)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-top:15px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.callout{border-left:4px solid var(--amber);background:#fff8eb;padding:15px 17px;border-radius:8px;color:#604719}.callout strong{display:block;margin-bottom:4px}
+.stat{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:11px 0;gap:14px}.stat:last-child{border:0}.stat span:first-child{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+.insight{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.insight .card h3{font-size:15px;margin:0 0 7px}.insight .card p{font-size:13px;color:var(--muted);margin:0}
+.footer{color:var(--muted);font-size:12px;margin-top:25px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.insight{grid-template-columns:1fr}}
+@media(max-width:480px){.wrap{padding:15px}.top{padding:24px}.grid{grid-template-columns:1fr}.kpi{font-size:26px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top">
+<div class="eyebrow">Digital Experience · Experimentation · Statistical Analysis</div>
+<h1>Landing Page A/B Test</h1>
+<p>Evaluating whether an alternate landing page improves website engagement by reducing the share of sessions that leave after viewing a single page.</p>
+<div class="meta"><span class="pill">Maven Analytics Guided Project</span><span class="pill">95% confidence level</span><span class="pill">Excel-based analysis</span></div>
+</header>
+
+<section class="section">
+<h2>Executive summary</h2>
+<p class="section-intro">The observed bounce rates are nearly identical. The confidence interval includes zero, so this test does not provide sufficient evidence that either landing page performs better.</p>
+<div class="grid">
+<div class="card"><div class="kpi-label">Lander-1 bounce rate</div><div class="kpi">53.24%</div><div class="sub">1,233 bounced sessions / 2,316 sessions</div></div>
+<div class="card"><div class="kpi-label">Home bounce rate</div><div class="kpi">53.32%</div><div class="sub">1,596 bounced sessions / 2,993 sessions</div></div>
+<div class="card"><div class="kpi-label">Observed difference</div><div class="kpi">0.086 pp</div><div class="sub">Home minus Lander-1</div></div>
+<div class="card"><div class="kpi-label">Margin of error</div><div class="kpi">±2.706 pp</div><div class="sub">95% confidence interval</div></div>
+</div>
+</section>
+
+<section class="section two">
+<div class="card">
+<h2>Bounce rate comparison</h2>
+<p class="section-intro">Percentage of sessions that bounced; lower is better.</p>
+<div class="barrow"><strong>Lander-1</strong><div class="barbg"><div class="bar blue" style="width:53.238%"></div></div><strong>53.24%</strong></div>
+<div class="barrow"><strong>Home</strong><div class="barbg"><div class="bar teal" style="width:53.324%"></div></div><strong>53.32%</strong></div>
+<div class="legend"><span><i class="dot" style="background:var(--blue)"></i>Lander-1</span><span><i class="dot" style="background:var(--teal)"></i>Home</span></div>
+</div>
+<div class="card">
+<h2>Statistical test</h2>
+<div class="stat"><span>Confidence level</span><strong>95%</strong></div>
+<div class="stat"><span>Observed difference (Home − Lander-1)</span><strong>+0.086 pp</strong></div>
+<div class="stat"><span>95% confidence interval</span><strong>−2.620 to +2.792 pp</strong></div>
+<div class="stat"><span>Margin of error</span><strong>2.706 pp</strong></div>
+<div class="stat"><span>Decision</span><strong style="color:var(--amber)">Not statistically significant</strong></div>
+</div>
+</section>
+
+<section class="section">
+<div class="callout"><strong>Business interpretation</strong>The measured difference is very small, and the confidence interval spans both a possible improvement and a possible decline. The results do not establish a winning page. Avoid declaring a winner based on this sample alone.</div>
+</section>
+
+<section class="section">
+<h2>Experiment results</h2>
+<div class="card">
+<table><thead><tr><th>Landing page</th><th>Sessions</th><th>Bounced sessions</th><th>Bounce rate</th></tr></thead>
+<tbody><tr><td>/lander-1</td><td>2,316</td><td>1,233</td><td>53.24%</td></tr><tr><td>/home</td><td>2,993</td><td>1,596</td><td>53.32%</td></tr><tr><th>Total</th><th>5,309</th><th>2,829</th><th>53.29%</th></tr></tbody></table>
+</div>
+</section>
+
+<section class="section">
+<h2>Key findings & recommended next steps</h2>
+<div class="insight">
+<div class="card"><h3>1 · No clear winner</h3><p>The bounce rates differ by less than one tenth of a percentage point. The observed gap is not statistically distinguishable from zero at the 95% confidence level.</p></div>
+<div class="card"><h3>2 · Preserve the control</h3><p>Do not roll out a change solely on the basis of this result. Keep the current experience while gathering more evidence or testing a more substantial design change.</p></div>
+<div class="card"><h3>3 · Improve the next test</h3><p>Define a primary metric and minimum detectable effect in advance; verify balanced traffic allocation and segment results by device and acquisition channel.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Methodology & data notes</h2>
+<div class="card">
+<p><strong>Approach:</strong> Compare the proportion of sessions that bounced for each landing page, calculate the difference in proportions, and interpret the 95% confidence interval and margin of error.</p>
+<p><strong>Metric:</strong> Bounce rate = bounced sessions ÷ total sessions.</p>
+<p><strong>Interpretation:</strong> Because the confidence interval includes zero, the analysis does not show a statistically significant difference between the two page bounce rates.</p>
+<p><strong>Data validation note:</strong> The supplied workbook contains a prepared <em>landing_page_test</em> summary and separate raw <em>website_sessions</em> and <em>website_pageviews</em> tabs. The raw tabs have different date coverage and do not directly reconcile to the summary counts. This dashboard therefore uses the prepared landing-page test summary for the reported comparison; the raw tabs should be reconciled before extending the analysis.</p>
+</div>
+</section>
+<footer class="footer">Portfolio project · Landing Page A/B Test · Prepared from the supplied Maven Analytics workbook. This dashboard is a static, responsive HTML file and can be published with GitHub Pages.</footer>
+</main></body></html>
