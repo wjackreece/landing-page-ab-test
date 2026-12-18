@@ -41,14 +41,5 @@ landing-page-ab-test/
 └── README.md
 ```
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `landing-page-ab-test`.
-2. Add the dashboard file and name it `index.html`.
-3. Add this `README.md` at the repository root.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, select **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then save.
-7. After deployment, open the GitHub Pages URL shown in Settings → Pages.
-
 ## Source
 Maven Analytics Guided Project: https://app.mavenanalytics.io/guided-projects/8c4fe9d3-e71c-4333-82a6-0c06ff1557a1#projectBrief
